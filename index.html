@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>موقع بـ Trigger</title>
+</head>
+<body>
+  <h1>مرحباً بك في موقع التريجر</h1>
+  <p>اضغط الزر أو فقط افتح الصفحة لتشغيل التريجر.</p>
+  <button id="myTriggerButton">شغّل التريجر</button>
+
+  <script>
+    // تريجر يشغل عند تحميل الصفحة
+    document.addEventListener("DOMContentLoaded", function() {
+      console.log("الصفحة مُحمّلة — تريجر تلقائي");
+      // يمكنك هنا تنفيذ ما تريده، مثلاً إعادة توجيه:
+      // window.location.href = "https://q6ip1.github.io/ABU-3TB/";
+    });
+
+    // تريجر عند الضغط على الزر
+    document.getElementById("myTriggerButton").addEventListener("click", function() {
+      console.log("تم الضغط على الزر — تشغيل التريجر");
+      alert("التريجر اشتغل من الزر!");
+      // تنفيذ أي كود تبيه هنا
+    });
+  </script>
+</body>
+</html>
